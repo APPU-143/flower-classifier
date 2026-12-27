@@ -1,0 +1,57 @@
+[
+  {
+    "label": "Hibiscus",
+    "path": "C:\\Users\\DELL\\Desktop\\ML LAB\\flower-classifier\\data\\flowers-102\\jpg\\image_01713.jpg",
+    "orig_id": 82,
+    "new_class_id": 81,
+    "is_difficult": false,
+    "true_species": "Hibiscus",
+    "pred_species": "Hibiscus",
+    "max_prob": 0.9988,
+    "nearest_pca_dist": 19.56
+  },
+  {
+    "label": "Yellow iris",
+    "path": "C:\\Users\\DELL\\Desktop\\ML LAB\\flower-classifier\\data\\flowers-102\\jpg\\image_06351.jpg",
+    "orig_id": 14,
+    "new_class_id": 14,
+    "is_difficult": false,
+    "true_species": "Yellow iris",
+    "pred_species": "Yellow iris",
+    "max_prob": 0.997,
+    "nearest_pca_dist": 26.61
+  },
+  {
+    "label": "Flame lily",
+    "path": "C:\\Users\\DELL\\Desktop\\ML LAB\\flower-classifier\\data\\flowers-102\\jpg\\image_06784.jpg",
+    "orig_id": 20,
+    "new_class_id": 20,
+    "is_difficult": false,
+    "true_species": "Flame lily",
+    "pred_species": "Flame lily",
+    "max_prob": 0.9894621968269348,
+    "nearest_pca_dist": 34.07714087284617
+  },
+  {
+    "label": "Pink quill",
+    "path": "C:\\Users\\DELL\\Desktop\\ML LAB\\flower-classifier\\data\\flowers-102\\jpg\\image_06018.jpg",
+    "orig_id": 92,
+    "new_class_id": 91,
+    "is_difficult": false,
+    "true_species": "Pink quill",
+    "pred_species": "Pink quill",
+    "max_prob": 0.9831995964050293,
+    "nearest_pca_dist": 35.28325194309618
+  },
+  {
+    "label": "Difficult example",
+    "path": "C:\\Users\\DELL\\Desktop\\ML LAB\\flower-classifier\\data\\flowers-102\\jpg\\image_03546.jpg",
+    "orig_id": 71,
+    "new_class_id": 70,
+    "is_difficult": true,
+    "true_species": "Azalea",
+    "pred_species": "Great masterwort",
+    "max_prob": 0.34713783860206604,
+    "nearest_pca_dist": 26.77355542144387
+  }
+]

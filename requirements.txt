@@ -1,0 +1,28 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+# Exact installed versions used in this project (Python 3.13.2 on Windows)
+# Core deep learning (used ONLY for dataset download and frozen MobileNetV2 feature extraction)
+torch==2.16.0+cpu
+torchvision==0.29.2
+
+# Dataset loading (.mat files used by Flowers102) & distance calculations
+scipy==1.18.1
+
+# Machine learning & data handling
+scikit-learn==1.9.1
+numpy==2.5.5
+pandas==3.1.1
+joblib==1.6.0
+
+# Image handling & plots
+pillow==12.2.0
+matplotlib==3.11.2
+
+# Web app, PDF report & offline voice output
+streamlit==1.68.0
+fpdf2==2.9.0
+pyttsx3==2.99
+pywin32==312
+comtypes==1.5.0
+
+# Used in verification scripts to read generated PDFs
+pypdf==7.2.0

@@ -1,0 +1,27 @@
+{
+  "chosen_model": "Logistic Regression",
+  "best_params": {
+    "clf__C": 0.1,
+    "pca__n_components": 0.95
+  },
+  "best_settings_text": "C=0.1, pca.n_components=0.95",
+  "selection_reason": "Highest 5-fold CV mean accuracy (92.45%).",
+  "cv_folds": 5,
+  "cv_random_state": 42,
+  "mean_cv_accuracy": 0.9245448970465606,
+  "std_cv_accuracy": 0.004954906576904772,
+  "mean_cv_macro_f1": 0.9159914265035874,
+  "oof_probability_accuracy": 0.9245457345241762,
+  "pca_n_components_fitted": 877,
+  "pca_explained_variance": 0.95003342628479,
+  "final_train_fit_time_s": 5.942033290863037,
+  "test_photos": 1624,
+  "test_accuracy": 0.9273399014778325,
+  "test_top3_accuracy": 0.9747536945812808,
+  "test_macro_precision": 0.9325817582548624,
+  "test_macro_recall": 0.9135290007392843,
+  "test_macro_f1": 0.9190531844252228,
+  "num_classes": 101,
+  "model_file": "C:\\Users\\DELL\\Desktop\\ML LAB\\flower-classifier\\models\\best_flower_model.joblib",
+  "cv_proba_file": "C:\\Users\\DELL\\Desktop\\ML LAB\\flower-classifier\\features\\cv_proba_best.npy"
+}

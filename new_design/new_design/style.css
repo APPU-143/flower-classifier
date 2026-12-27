@@ -1,0 +1,77 @@
+/* Flower species classifier: look for Streamlit 1.68.
+   Classes named .st-key-... come from st.container(key="...") in the app. */
+:root{--leaf:#12402c;--leaf2:#2c5d45;--sun:#f9bd1f;--ink:#14261c;--soft:#4d6155;--tint:#eef4ee;--line:#d3dfd5;--pale:#dbe9de;--pad:clamp(20px,4.5vw,64px)}
+[data-testid="stHeader"]{display:none}
+[data-testid="stMainBlockContainer"]{max-width:none;padding:0 0 56px}
+[data-testid="stMainBlockContainer"]>[data-testid="stVerticalBlock"]{gap:0}
+/* Top bar */
+.st-key-topbar{background:var(--leaf);padding:12px var(--pad)}
+.st-key-topbar .brand{font:400 26px/1.3 'Instrument Serif',Georgia,serif;color:#fff;white-space:nowrap}
+.st-key-topbar a{padding:10px 2px;border-radius:0;background:none!important}
+.st-key-topbar a p{color:#fff!important;font-weight:600;font-size:16px}
+.st-key-topbar a:hover{box-shadow:inset 0 -3px 0 var(--leaf2)}
+.st-key-topbar a[aria-current="page"],.st-key-topbar .st-key-nav_on a{box-shadow:inset 0 -3px 0 var(--sun)}
+/* Green band (start, result, how it works) and pale band (not sure) */
+.st-key-band{background:var(--leaf);color:#fff;padding:20px var(--pad) 40px}
+.st-key-band_unsure{background:var(--tint);padding:20px var(--pad) 44px}
+.st-key-body{padding:28px var(--pad) 0}
+.st-key-band img,.st-key-band_unsure img,.st-key-body img{border-radius:10px;width:100%}
+.name{font:400 clamp(60px,8vw,112px)/.95 'Instrument Serif',Georgia,serif;margin:0;overflow-wrap:break-word}
+.name.long{font-size:clamp(44px,5.2vw,72px)}
+.sci{font:400 27px/1.2 'Instrument Serif',Georgia,serif;color:var(--pale);margin:10px 0 18px}
+.lead{font-size:19px;max-width:40ch;margin:16px 0 18px}
+.st-key-band .lead{color:var(--pale)}
+.h{font:400 28px/1.15 'Instrument Serif',Georgia,serif;margin:0 0 8px}
+.big{font:400 30px/1.2 'Instrument Serif',Georgia,serif;max-width:26ch;margin:0 0 20px}
+.soft{color:var(--soft)}
+/* Top 3 bars */
+.bars{display:flex;flex-direction:column;gap:14px;max-width:520px;margin:0 0 10px}
+.bars .cap{font-weight:600;color:var(--pale)}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;font-weight:500}
+.bar:nth-child(2){font-weight:700}.bar b{font-weight:inherit;font-variant-numeric:tabular-nums}
+.bar i{grid-column:1/-1;display:block;height:10px;border-radius:5px;background:var(--leaf2);overflow:hidden}
+.bar i::before{content:"";display:block;height:100%;width:max(var(--w),3px);background:var(--sun)}
+.st-key-band_unsure .bars .cap{color:var(--soft)}.st-key-band_unsure .bar{font-weight:500}
+.st-key-band_unsure .bar i{background:#dfe9e0}.st-key-band_unsure .bar i::before{background:var(--leaf)}
+[data-testid="stElementToolbar"]{display:none}
+/* Facts */
+.facts{display:grid;grid-template-columns:minmax(96px,130px) minmax(0,1fr);margin:0!important;padding:0!important}
+.facts dt,.facts dd{margin:0!important;padding:11px 0!important;border-bottom:1px solid var(--line);font-size:16px}
+.facts dt{color:var(--soft);font-weight:400}.facts dd{font-weight:500}
+.note{background:#fff4cf;border-radius:8px;padding:12px 16px;margin:16px 0 0}
+/* Buttons */
+.stButton button,.stDownloadButton button{min-height:48px;padding:0 22px;border-radius:8px;border:1.5px solid var(--leaf);background:#fff;color:var(--leaf)}
+.stButton button p,.stDownloadButton button p{font-weight:700;font-size:16px;white-space:nowrap}
+.stButton button:hover,.stDownloadButton button:hover{border-color:var(--leaf);background:var(--tint);color:var(--leaf)}
+.st-key-band .stButton button{background:transparent;border-color:#fff;color:#fff}
+.st-key-band .stButton button:hover{background:var(--leaf2);color:#fff}
+.stDownloadButton button,.st-key-main_action button{background:var(--sun)!important;border-color:var(--sun)!important;color:var(--ink)!important}
+.stDownloadButton button:hover,.st-key-main_action button:hover{background:#ffcf4d!important}
+button:focus-visible,a:focus-visible{outline:3px solid var(--sun)!important;outline-offset:2px}
+/* Upload box */
+.st-key-band [data-testid="stFileUploaderDropzone"]{background:transparent;border:2px dashed #7fa58d;border-radius:12px;padding:24px;min-height:100px}
+.st-key-band [data-testid="stFileUploaderDropzone"] *{color:var(--pale)}
+.st-key-band [data-testid="stFileUploaderDropzone"] button{background:var(--sun);border:0;min-height:48px;padding:0 22px}
+.st-key-band [data-testid="stFileUploaderDropzone"] button *{color:var(--ink)!important;font-weight:700}
+/* Tabs */
+.st-key-tabs [data-baseweb="tab-list"],.st-key-tabs [role="tablist"]{padding:0 var(--pad);gap:36px;border-bottom:1px solid var(--line)}
+.st-key-tabs [role="tab"]{min-height:56px;padding:0 2px}
+.st-key-tabs [role="tab"] p{font-size:17px;font-weight:600;color:var(--ink)}
+.st-key-tabs [role="tab"][aria-selected="true"]{box-shadow:inset 0 -4px 0 var(--sun)}
+.st-key-tabs [data-baseweb="tab-highlight"],.st-key-tabs .react-aria-SelectionIndicator{background:var(--sun)!important}
+.st-key-tabs [role="tabpanel"]{padding:28px var(--pad) 0}
+/* Size steps */
+.step{display:flex;justify-content:space-between;gap:12px;padding:13px 16px;border-radius:8px;border:1.5px solid var(--tint);background:var(--tint);font-weight:600;margin:0 0 10px}
+.step.now{background:#fff;border-color:var(--leaf)}
+/* How it works */
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px;margin-top:20px}
+.flow div{border-top:4px solid var(--sun);padding-top:14px;color:var(--pale)}
+.flow b{display:block;font:400 27px/1.1 'Instrument Serif',Georgia,serif;color:#fff;margin-bottom:6px}
+.algo{display:grid;grid-template-columns:minmax(110px,170px) minmax(0,1fr) 68px;gap:16px;align-items:center;margin:0 0 12px;font-weight:500}
+.algo i{display:block;height:26px;border-radius:4px;background:var(--tint);overflow:hidden}
+.algo i::before{content:"";display:block;height:100%;width:var(--w);background:var(--leaf)}
+.algo.best{font-weight:700}.algo.best i::before{background:var(--sun)}
+.algo span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.fig{font:400 clamp(48px,5.4vw,72px)/1 'Instrument Serif',Georgia,serif;margin:0}
+.figt{color:var(--soft);max-width:26ch;margin:6px 0 24px}
+@media(max-width:640px){.st-key-tabs [role="tablist"]{gap:20px}.st-key-tabs [role="tab"] p{font-size:15px}.lead{font-size:17px}.algo{grid-template-columns:104px minmax(0,1fr) 60px;gap:10px}}

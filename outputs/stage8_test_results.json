@@ -1,0 +1,102 @@
+[
+  {
+    "test": "Sample button: Hibiscus",
+    "status": "PASSED",
+    "detail": "exc=0, err=0, tabs=['Flower details', 'Why this answer'], sizes_ok=True, no_jargon=True"
+  },
+  {
+    "test": "Sample button: Yellow iris",
+    "status": "PASSED",
+    "detail": "exc=0, err=0, tabs=['Flower details', 'Why this answer'], sizes_ok=True, no_jargon=True"
+  },
+  {
+    "test": "Sample button: Flame lily",
+    "status": "PASSED",
+    "detail": "exc=0, err=0, tabs=['Flower details', 'Why this answer'], sizes_ok=True, no_jargon=True"
+  },
+  {
+    "test": "Sample button: Pink quill",
+    "status": "PASSED",
+    "detail": "exc=0, err=0, tabs=['Flower details', 'Why this answer'], sizes_ok=True, no_jargon=True"
+  },
+  {
+    "test": "Sample button: Difficult example",
+    "status": "PASSED",
+    "detail": "exc=0, err=0, unsure_ok=True, no_jargon=True"
+  },
+  {
+    "test": "App running with internet off",
+    "status": "PASSED",
+    "detail": "AppTest rendered offline with local fonts, weights, model & CSV"
+  },
+  {
+    "test": "Format test: JPG",
+    "status": "PASSED",
+    "detail": "pred=Hibiscus (99.9%)"
+  },
+  {
+    "test": "Format test: PNG",
+    "status": "PASSED",
+    "detail": "pred=Hibiscus (99.9%)"
+  },
+  {
+    "test": "Format test: WEBP",
+    "status": "PASSED",
+    "detail": "pred=Hibiscus (99.6%)"
+  },
+  {
+    "test": "Sideways phone photo (EXIF tag 6)",
+    "status": "PASSED",
+    "detail": "restored_size=(641, 500), pred=Hibiscus (99.8%)"
+  },
+  {
+    "test": "Very large photo (4000 x 3000)",
+    "status": "PASSED",
+    "detail": "pred=Hibiscus (99.9%)"
+  },
+  {
+    "test": "Very small photo (64 x 64)",
+    "status": "PASSED",
+    "detail": "no crash; pred=Hibiscus (93.1%)"
+  },
+  {
+    "test": "Broken file handling",
+    "status": "PASSED",
+    "detail": "caught UnidentifiedImageError cleanly"
+  },
+  {
+    "test": "Not sure photo (Difficult example)",
+    "status": "PASSED",
+    "detail": "prob=34.7% (<45%), dist=26.77"
+  },
+  {
+    "test": "Not sure photo (non-flower 12th.jpg)",
+    "status": "PASSED",
+    "detail": "prob=92.0%, dist=97.42 (>67.69)"
+  },
+  {
+    "test": "PDF report (sure result)",
+    "status": "PASSED",
+    "detail": "pages=1, bytes=140447, sizes+note+\u00d7=True"
+  },
+  {
+    "test": "PDF report (not sure result)",
+    "status": "PASSED",
+    "detail": "pages=1, bytes=147306, hides_answer=True"
+  },
+  {
+    "test": "PDF report (Bromeliad family-level)",
+    "status": "PASSED",
+    "detail": "pages=1, bytes=141195"
+  },
+  {
+    "test": "Voice output (sure result)",
+    "status": "NOT TESTED",
+    "detail": "sandbox blocked COM: Voice output could not be generated (Traceback (most recent call "
+  },
+  {
+    "test": "Voice output (not sure result)",
+    "status": "NOT TESTED",
+    "detail": "sandbox blocked COM: Voice output could not be generated (Traceback (most recent call "
+  }
+]

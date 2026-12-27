@@ -1,0 +1,30 @@
+# Large downloadable dataset (Oxford 102 Flowers, ~660 MB; 102flowers.tgz > 100 MB GitHub limit)
+# Re-download using: python src/stage1_setup_and_download.py
+data/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets & local environment files
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Redundant archive / duplicate download copy (extracted/original files are tracked)
+new_design.zip
+species (1).csv
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log

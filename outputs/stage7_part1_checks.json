@@ -1,0 +1,86 @@
+{
+  "exact_sha256_pairs": 0,
+  "dhash_le0": 5,
+  "dhash_le4": 6,
+  "dhash_le6": 9,
+  "pca_le1": 1,
+  "pca_le5": 1,
+  "pca_le10": 9,
+  "combined_flagged_count": 6,
+  "original_test_count": 1624,
+  "original_test_accuracy": 0.9273399014778325,
+  "original_test_top3": 0.9747536945812808,
+  "clean_test_count": 1618,
+  "clean_test_accuracy": 0.927070457354759,
+  "clean_test_top3": 0.9746600741656366,
+  "strict_flagged_count": 5,
+  "strict_clean_accuracy": 0.9271155033971588,
+  "sample_pairs": [
+    {
+      "test_idx": 1413,
+      "train_idx": 1436,
+      "test_file": "image_07029.jpg",
+      "train_file": "image_08080.jpg",
+      "test_species": "Siam tulip",
+      "train_species": "Siam tulip",
+      "hamming_dhash": 0,
+      "pca_dist": 0.0935763392326318,
+      "model_correct": true
+    },
+    {
+      "test_idx": 1531,
+      "train_idx": 165,
+      "test_file": "image_01889.jpg",
+      "train_file": "image_01906.jpg",
+      "test_species": "Sacred lotus",
+      "train_species": "Sacred lotus",
+      "hamming_dhash": 0,
+      "pca_dist": 5.414912525945552,
+      "model_correct": true
+    },
+    {
+      "test_idx": 905,
+      "train_idx": 1181,
+      "test_file": "image_01929.jpg",
+      "train_file": "image_01959.jpg",
+      "test_species": "Sacred lotus",
+      "train_species": "Sacred lotus",
+      "hamming_dhash": 0,
+      "pca_dist": 7.184047012876419,
+      "model_correct": true
+    },
+    {
+      "test_idx": 23,
+      "train_idx": 6332,
+      "test_file": "image_01862.jpg",
+      "train_file": "image_01887.jpg",
+      "test_species": "Sacred lotus",
+      "train_species": "Sacred lotus",
+      "hamming_dhash": 0,
+      "pca_dist": 8.049101729146487,
+      "model_correct": true
+    },
+    {
+      "test_idx": 71,
+      "train_idx": 4744,
+      "test_file": "image_07040.jpg",
+      "train_file": "image_07015.jpg",
+      "test_species": "Siam tulip",
+      "train_species": "Siam tulip",
+      "hamming_dhash": 0,
+      "pca_dist": 16.577116097786153,
+      "model_correct": true
+    },
+    {
+      "test_idx": 1486,
+      "train_idx": 6225,
+      "test_file": "image_01867.jpg",
+      "train_file": "image_01933.jpg",
+      "test_species": "Sacred lotus",
+      "train_species": "Sacred lotus",
+      "hamming_dhash": 1,
+      "pca_dist": 10.466521218284104,
+      "model_correct": true
+    }
+  ]
+}

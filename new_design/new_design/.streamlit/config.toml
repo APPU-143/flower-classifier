@@ -1,0 +1,35 @@
+[server]
+enableStaticServing = true
+maxUploadSize = 20
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#12402c"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#eef4ee"
+textColor = "#14261c"
+borderColor = "#d3dfd5"
+baseRadius = "8px"
+font = "'Instrument Sans', sans-serif"
+headingFont = "'Instrument Serif', Georgia, serif"
+
+[[theme.fontFaces]]
+family = "Instrument Sans"
+url = "app/static/instrument-sans-latin-wght-normal.woff2"
+weight = "400 700"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Instrument Serif"
+url = "app/static/instrument-serif-latin-400-normal.woff2"
+weight = "400"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Instrument Serif"
+url = "app/static/instrument-serif-latin-400-italic.woff2"
+weight = "400"
+style = "italic"

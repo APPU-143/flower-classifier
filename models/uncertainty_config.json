@@ -1,0 +1,31 @@
+{
+  "prob_threshold": 0.45,
+  "dist_percentile": 99.0,
+  "dist_threshold": 67.69124603271484,
+  "calibration_source": "Training data only: cv_proba_best.npy and 5-fold cross-fold PCA NN Euclidean distances",
+  "fold_pca_components": [
+    851,
+    852,
+    851,
+    854,
+    851
+  ],
+  "final_pca_components": 877,
+  "train_cv_summary": {
+    "total_refused": 596,
+    "total_refused_pct": 0.0917770249461041,
+    "correct_wrongly_refused": 305,
+    "correct_refused_pct": 0.050799467021985345,
+    "wrong_caught": 291,
+    "wrong_caught_pct": 0.5938775510204082,
+    "accepted_count": 5898,
+    "accepted_accuracy": 0.9662597490674805
+  },
+  "not_flowers_check": {
+    "folder_exists": false,
+    "total": 0,
+    "refused": 0,
+    "missed": 0,
+    "items": []
+  }
+}
